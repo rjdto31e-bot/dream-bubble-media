@@ -33,3 +33,4 @@ World: 꿈방울 마을 / Dream Bubble village, a cloud village in the night sky
 
 ## Episode log (append one line per episode; never repeat a topic)
 - Ep.1 (2026-11-27) 반짝이의 양치 대작전 / Twinkle's Brushing Mission — 신체운동·건강, brushing teeth before bed. Shorts only (pilot).
+- Ep.2 (2026-11-30) 차곡이의 꿈방울 세기 / Tidy Counts the Dream Bubbles — 자연탐구, counting 1–5 and one-to-one matching (wind scatters the dream bubbles; Tidy leads the count, the 5th bubble was in his toy-box shell; counting song + count-the-stars). Main 16:9 + Shorts, KO/EN.
